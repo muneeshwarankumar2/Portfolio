@@ -128,8 +128,7 @@ button { color: inherit; font: inherit; }
 
 .about-section { overflow: hidden; background: #e8e5de; color: var(--ink); }
 .about-inner { position: relative; display: grid; min-height: 590px; align-items: center; gap: clamp(36px, 7vw, 95px); padding-block: 100px; grid-template-columns: minmax(240px, .75fr) 1.25fr; }
-.about-photo { width: min(100%, 380px); margin: 0 auto; background: transparent; }
-.about-photo > svg { display: block; width: 100%; height: auto; overflow: visible; }
+.about-photo { width: min(100%, 380px); aspect-ratio: 4 / 5; margin: 0 auto; }
 .about-copy { position: relative; z-index: 1; }
 .about-copy .eyebrow { color: #6b6861; }
 .about-copy h2 { font-size: clamp(43px, 5.1vw, 65px); }
@@ -270,5 +269,4 @@ button { color: inherit; font: inherit; }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
     .reveal { opacity: 1; transform: none; }
-    .about-photo.reveal, .about-photo.reveal.is-visible:hover { transform: none; }
 }
