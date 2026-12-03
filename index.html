@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111114">
+    <meta name="description" content="The portfolio of Alex Morgan, a creative developer building thoughtful digital experiences.">
+    <title>Alex Morgan — Creative Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <svg class="icon-library" aria-hidden="true" focusable="false">
+        <symbol id="hero-mask" viewBox="0 0 64 64">
+            <path d="M32 4 54 15l-3 21c-2 12-10 20-19 24-9-4-17-12-19-24l-3-21L32 4Z" fill="#f04436" stroke="#f3f0e9" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="m13 19 19-10 19 10-2 8c-5-4-11-6-17-6s-12 2-17 6l-2-8Z" fill="#17171a"/>
+            <path d="m16 30 13-5-3 10-11 4 1-9Zm32 0-13-5 3 10 11 4-1-9Z" fill="#f3f0e9"/>
+            <path d="m18 43 9-4m19 4-9-4" stroke="#17171a" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="m32 25-2 10 2 4 2-4-2-10Z" fill="#17171a"/>
+        </symbol>
+    </svg>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <header class="site-header">
+        <a class="wordmark" href="#home" aria-label="Alex Morgan, home"><span class="wordmark-icon" aria-hidden="true">A</span> ALEX<span class="wordmark-dot">.</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+            <span></span><span></span>
+        </button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero section-shell" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="eyebrow-line"></span> CREATIVE DEVELOPER <span class="eyebrow-slash">/</span> PORTLAND, OR</p>
+                <h1>I make the<br>web feel <span class="hero-accent">alive<span class="hero-period">.</span></span></h1>
+                <p class="hero-intro">I’m Alex — a developer and digital maker building thoughtful experiences with a little extra spark.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+                    <a class="text-link" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="hero-note"><svg class="mask-icon note-mask" aria-hidden="true"><use href="#hero-mask"></use></svg> GOOD IDEAS DESERVE GREAT EXECUTION</div>
+            </div>
+            <div class="hero-art" aria-label="Abstract red web-inspired artwork" role="img">
+                <div class="art-glow"></div>
+                <svg class="web-art" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+                    <circle cx="300" cy="300" r="248"/>
+                    <circle cx="300" cy="300" r="185"/>
+                    <circle cx="300" cy="300" r="121"/>
+                    <circle cx="300" cy="300" r="57"/>
+                    <path d="M300 52v496M52 300h496M125 125l350 350M475 125 125 475M204 65l192 470M535 204 65 396M396 65 204 535M65 204l470 192"/>
+                    <path class="web-detail" d="M300 52c-8 71-1 135 0 248 1 113-8 177 0 248m248-248c-71-8-135-1-248 0-113 1-177-8-248 0m423-175c-58 43-97 94-175 175-81 78-132 117-175 175m350-350c-43 58-94 97-175 175-78 81-117 132-175 175"/>
+                </svg>
+                <div class="planet-orbits" aria-hidden="true">
+                    <span class="planet-orbit planet-orbit-jupiter"><span class="planet planet-jupiter"></span></span>
+                </div>
+                <div class="art-center"><svg class="mask-icon center-mask" aria-hidden="true"><use href="#hero-mask"></use></svg><span>MAKE<br>IT MATTER</span></div>
+                <span class="art-label art-label-top">FIG. 01 — IDEAS IN MOTION</span>
+                <span class="art-label art-label-bottom">BUILT WITH INTENTION / 2026</span>
+                <span class="art-orbit orbit-one"></span>
+                <span class="art-orbit orbit-two"></span>
+            </div>
+            <a class="scroll-cue" href="#projects"><span></span> SCROLL TO EXPLORE</a>
+        </section>
+
+        <section class="work-section section-shell" id="projects">
+            <div class="section-heading reveal">
+                <div>
+                    <p class="eyebrow"><span class="eyebrow-line"></span> PROJECTS / 2023—26</p>
+                    <h2>Things I’ve <span class="serif-accent">made.</span></h2>
+                </div>
+                <p class="heading-note">A few experiments in making useful things<br>feel a little more human.</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card project-large reveal">
+                    <a class="project-visual visual-orbit" href="#contact" aria-label="Discuss the Orbit project">
+                        <div class="orbit-window">
+                            <span class="window-kicker">A BETTER KIND OF ROUTINE</span>
+                            <span class="orbit-wordmark">orbit<span>●</span></span>
+                            <span class="orbit-caption">Your day, in good company.</span>
+                            <span class="orbit-button">Find your flow <span aria-hidden="true">↗</span></span>
+                        </div>
+                        <span class="visual-index">01 / PRODUCT DESIGN</span>
+                    </a>
+                    <div class="project-meta"><div><h3>Orbit — make room for focus</h3><p>A calmer workspace for busy minds.</p><a class="project-repo" href="https://github.com/muneeshwarankumar2/Portfolio" target="_blank" rel="noreferrer">VIEW REPOSITORY <span aria-hidden="true">↗</span></a></div><span class="project-year">2026</span></div>
+                </article>
+                <article class="project-card reveal">
+                    <a class="project-visual visual-fieldnotes" href="#contact" aria-label="Discuss the Fieldnotes project">
+                        <span class="fieldnotes-label">FIELDNOTES<br><span>VOL. 08 — THE EVERYDAY</span></span>
+                        <span class="fieldnotes-sun" aria-hidden="true"></span>
+                        <span class="fieldnotes-copy">Notice<br>more.</span>
+                        <span class="visual-index">02 / INTERACTIVE STORY</span>
+                    </a>
+                    <div class="project-meta"><div><h3>Fieldnotes — collect the small things</h3><p>An interactive journal for the curious.</p><a class="project-repo" href="https://github.com/muneeshwarankumar2/Portfolio" target="_blank" rel="noreferrer">VIEW REPOSITORY <span aria-hidden="true">↗</span></a></div><span class="project-year">2025</span></div>
+                </article>
+                <article class="project-card reveal">
+                    <a class="project-visual visual-goodform" href="#contact" aria-label="Discuss the Goodform project">
+                        <span class="goodform-top">GOODFORM® <span>OBJECTS FOR DAILY RITUALS</span></span>
+                        <span class="goodform-shape shape-one"></span>
+                        <span class="goodform-shape shape-two"></span>
+                        <span class="goodform-title">Live<br>with less.</span>
+                        <span class="goodform-cta">DISCOVER THE COLLECTION&nbsp; ↗</span>
+                        <span class="visual-index">03 / BRAND & COMMERCE</span>
+                    </a>
+                    <div class="project-meta"><div><h3>Goodform — everyday, considered</h3><p>A warm digital home for useful objects.</p><a class="project-repo" href="https://github.com/muneeshwarankumar2/Portfolio" target="_blank" rel="noreferrer">VIEW REPOSITORY <span aria-hidden="true">↗</span></a></div><span class="project-year">2024</span></div>
+                </article>
+            </div>
+            <div class="work-foot reveal"><span>MORE IN THE WORKS <span aria-hidden="true">↗</span></span><span>THOUGHTFUL BY DESIGN. BUILT TO LAST.</span></div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-inner section-shell">
+                <figure class="about-photo reveal">
+                    <svg viewBox="0 0 520 580" role="img" aria-labelledby="about-hero-title about-hero-description">
+                        <title id="about-hero-title">Original masked hero</title>
+                        <desc id="about-hero-description">A red-and-black masked hero in an angular suit, illustrated on a transparent background.</desc>
+                        <defs>
+                            <linearGradient id="helmet" x1="185" y1="50" x2="340" y2="250" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#ff5547"/>
+                                <stop offset="1" stop-color="#9f211f"/>
+                            </linearGradient>
+                            <linearGradient id="armor" x1="150" y1="245" x2="365" y2="520" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#28282d"/>
+                                <stop offset="1" stop-color="#101013"/>
+                            </linearGradient>
+                            <linearGradient id="chest" x1="205" y1="272" x2="324" y2="460" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#f04436"/>
+                                <stop offset="1" stop-color="#a92321"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M184 219c-70 27-102 90-121 194l-18 113 114-35 45-137 10-103-30-32Z" fill="#17171b" stroke="#101013" stroke-width="5" stroke-linejoin="round"/>
+                        <path d="M336 219c70 27 102 90 121 194l18 113-114-35-45-137-10-103 30-32Z" fill="#17171b" stroke="#101013" stroke-width="5" stroke-linejoin="round"/>
+                        <path d="m79 393 76-61-18 118-94 76 36-133Zm362 0-76-61 18 118 94 76-36-133Z" fill="#a92321"/>
+                        <path d="M187 225h146l44 46 30 88 23 160H90l23-160 30-88 44-46Z" fill="url(#armor)" stroke="#101013" stroke-width="5" stroke-linejoin="round"/>
+                        <path d="m189 258 71 37 71-37 33 46-29 124-75 61-75-61-29-124 33-46Z" fill="url(#chest)" stroke="#101013" stroke-width="5" stroke-linejoin="round"/>
+                        <path d="m217 303 43 23 43-23-16 46h-54l-16-46Z" fill="#17171b"/>
+                        <path d="m233 349 27 16 27-16-9 49-18 20-18-20-9-49Z" fill="#f3f0e9"/>
+                        <path d="M198 58 260 30l62 28 28 82-20 92-70 42-70-42-20-92 28-82Z" fill="url(#helmet)" stroke="#101013" stroke-width="5" stroke-linejoin="round"/>
+                        <path d="M190 125h140l-12 57-58 43-58-43-12-57Z" fill="#111114" stroke="#242429" stroke-width="4" stroke-linejoin="round"/>
+                        <path d="m203 145 50-8-7 24-49 10 6-26Zm114 0-50-8 7 24 49 10-6-26Z" fill="#f3f0e9"/>
+                        <path d="m260 138 8 51-8 10-8-10 8-51Z" fill="#f04436"/>
+                        <path d="m176 112 26-44m142 44-26-44M168 194l28 22m156-22-28 22" stroke="#ff796c" stroke-opacity=".72" stroke-width="5" stroke-linecap="round"/>
+                        <path d="M140 336 111 494m269-158 29 158M215 263l-15 30m105-30 15 30" stroke="#77747a" stroke-opacity=".72" stroke-width="4" stroke-linecap="round"/>
+                    </svg>
+                </figure>
+                <div class="about-copy reveal">
+                    <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE ABOUT ME</p>
+                    <h2>Curiosity first.<br><span class="serif-accent">Craft always.</span></h2>
+                    <div class="about-columns">
+                        <p>I’m a creative developer who cares about the details — the tiny transition, the clear sentence, the moment a product just makes sense. I bring design and code together to make the internet feel more considered.</p>
+                        <p>When I’m away from my screen, you’ll find me sketching ideas, out on a trail, or finding a very good cup of coffee. I believe the best work starts with paying attention.</p>
+                    </div>
+                    <div class="skill-list"><span>WHAT I BRING</span><p>Creative development <i>·</i> Interaction design <i>·</i> Front-end craft <i>·</i> Prototyping</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="certificates-section section-shell" id="certificates">
+            <div class="section-heading reveal">
+                <div>
+                    <p class="eyebrow"><span class="eyebrow-line"></span> LEARNING / ALWAYS IN PROGRESS</p>
+                    <h2>Proof of <span class="serif-accent">practice.</span></h2>
+                </div>
+                <p class="heading-note">A few milestones from the<br>learning journey.</p>
+            </div>
+            <div class="certificate-grid">
+                <article class="certificate-card reveal">
+                    <span class="certificate-number">CERTIFICATE / 01</span>
+                    <span class="certificate-stamp"><svg class="mask-icon" aria-hidden="true"><use href="#hero-mask"></use></svg></span>
+                    <h3>Certificate title</h3>
+                    <p>Issuing organization <span>•</span> Year</p>
+                    <span class="certificate-status">ADD YOUR CREDENTIAL DETAILS</span>
+                </article>
+                <article class="certificate-card reveal">
+                    <span class="certificate-number">CERTIFICATE / 02</span>
+                    <span class="certificate-stamp"><svg class="mask-icon" aria-hidden="true"><use href="#hero-mask"></use></svg></span>
+                    <h3>Certificate title</h3>
+                    <p>Issuing organization <span>•</span> Year</p>
+                    <span class="certificate-status">ADD YOUR CREDENTIAL DETAILS</span>
+                </article>
+                <article class="certificate-card reveal">
+                    <span class="certificate-number">CERTIFICATE / 03</span>
+                    <span class="certificate-stamp"><svg class="mask-icon" aria-hidden="true"><use href="#hero-mask"></use></svg></span>
+                    <h3>Certificate title</h3>
+                    <p>Issuing organization <span>•</span> Year</p>
+                    <span class="certificate-status">ADD YOUR CREDENTIAL DETAILS</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section section-shell" id="contact">
+            <div class="contact-art" aria-hidden="true">
+                <svg viewBox="0 0 400 400" fill="none">
+                    <circle cx="200" cy="200" r="160"/>
+                    <circle cx="200" cy="200" r="110"/>
+                    <circle cx="200" cy="200" r="60"/>
+                    <path d="M200 40v320M40 200h320M87 87l226 226M313 87 87 313M140 47l120 306M353 140 47 260M260 47 140 353M47 140l306 120"/>
+                </svg>
+                <svg class="mask-icon contact-mask" aria-hidden="true"><use href="#hero-mask"></use></svg>
+            </div>
+            <div class="contact-copy reveal">
+                <p class="eyebrow"><span class="eyebrow-line"></span> HAVE A GOOD ONE IN MIND?</p>
+                <h2>Let’s make<br><span class="serif-accent">something matter.</span></h2>
+                <p>Have a project, a question, or a favorite coffee spot to share? My inbox is open.</p>
+                <a class="button button-light" href="mailto:hello@example.com">Say hello <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="contact-aside"><span>GOOD WORK STARTS WITH A CONVERSATION.</span><span>01 — 03</span></div>
+        </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+        <a class="wordmark" href="#home"><span class="wordmark-icon" aria-hidden="true">A</span> ALEX<span class="wordmark-dot">.</span></a>
+        <p>DESIGNED WITH CURIOSITY. BUILT WITH CARE.</p>
+        <div class="footer-links"><a href="https://github.com/muneeshwarankumar2/Portfolio" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><span>© <span id="current-year">2026</span> ALEX MORGAN</span></div>
+    </footer>
+</body>
+</html>
