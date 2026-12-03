@@ -25,7 +25,7 @@ button { color: inherit; font: inherit; }
 .section-shell, .site-header { width: min(1240px, calc(100% - 112px)); margin-inline: auto; }
 .site-header { position: absolute; z-index: 10; top: 0; left: 50%; display: flex; height: 90px; align-items: center; justify-content: space-between; transform: translateX(-50%); border-bottom: 1px solid var(--line); }
 .wordmark { display: inline-flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 800; letter-spacing: .12em; }
-.wordmark-icon { display: grid; width: 29px; height: 29px; place-items: center; color: var(--ink); background: var(--red); border-radius: 50%; font-family: Georgia, serif; font-size: 19px; font-style: italic; letter-spacing: 0; }
+.wordmark-icon { display: grid; width: 29px; height: 29px; place-items: center; color: var(--ink); background: var(--red); border-radius: 70%; font-family: Georgia, serif; font-size: 19px; font-style: italic; letter-spacing: 0; }
 .wordmark-dot { margin-left: -9px; color: var(--red); }
 .site-nav { display: flex; height: 100%; align-items: center; gap: 39px; color: #d3d0ca; font-size: 11px; }
 .site-nav > a { transition: color .2s ease; }
